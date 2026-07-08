@@ -1,0 +1,86 @@
+
+Bible quiz apps
+
+[
+  {
+    "id": 1,
+    "verse": "Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me.",
+    "question": "Which book of the Bible contains this verse?",
+    "choices": ["Proverbs", "Psalms", "Isaiah"],
+    "correct": "Psalms"
+  },
+  {
+    "id": 2,
+    "verse": "Am I my brother's keeper?",
+    "question": "Who said these words?",
+    "choices": ["Abel", "Cain", "Lamech"],
+    "correct": "Cain"
+  },
+  {
+    "id": 3,
+    "verse": "For God so loved the world that he gave his one and only Son, that whoever believes in him shall not perish but have eternal life.",
+    "question": "Complete the verse:",
+    "choices": ["eternal life", "everlasting joy", "the kingdom of God"],
+    "correct": "eternal life"
+  },
+  {
+    "id": 4,
+    "verse": "The LORD is my shepherd; I shall not want.",
+    "question": "Who is the author of this verse?",
+    "choices": ["Moses", "Solomon", "David"],
+    "correct": "David"
+  },
+  {
+    "id": 5,
+    "verse": "Trust in the LORD with all your heart and lean not on your own understanding.",
+    "question": "Complete the verse:",
+    "choices": ["strength", "understanding", "wisdom"],
+    "correct": "understanding"
+  },
+  {
+    "id": 6,
+    "verse": "Lord, we do not know where You are going, and how can we know the way?",
+    "question": "Who said these words?",
+    "choices": ["Peter", "Thomas", "Philip"],
+    "correct": "Thomas"
+  },
+  {
+    "id": 7,
+    "verse": "But the fruit of the Spirit is love, joy, peace, forbearance, kindness, goodness, faithfulness.",
+    "question": "Complete the verse:",
+    "choices": ["mercy", "faithfulness", "patience"],
+    "correct": "faithfulness"
+  },
+  {
+    "id": 8,
+    "verse": "Let there be light.",
+    "question": "Who spoke these words?",
+    "choices": ["God", "Adam", "Moses"],
+    "correct": "God"
+  },
+  {
+    "id": 9,
+    "verse": "Blessed are the poor in spirit, for theirs is the kingdom of heaven.",
+    "question": "Complete the verse:",
+    "choices": ["they shall be comforted", "theirs is the kingdom of heaven", "they shall inherit the earth"],
+    "correct": "theirs is the kingdom of heaven"
+  },
+  {
+    "id": 10,
+    "verse": "For I know that my Redeemer lives...",
+    "question": "Who said these words?",
+    "choices": ["Isaiah", "Jeremiah", "Job"],
+    "correct": "Job"
+  }
+]
+
+
+function handleChoice(selected, correct, nextQuestionFn) {
+  if (selected !== correct) {
+    setFeedback("incorrect answer. Please try again");
+    // Do NOT advance
+  } else {
+    setFeedback("✅ Correct!");
+    nextQuestionFn(); // move to next
+  }
+}
